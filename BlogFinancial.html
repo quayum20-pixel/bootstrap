@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlogFinancial</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      background: #032c13;
+    } */
+    .navbar-brand, .nav-link {
+      color: #fff;
+    }
+    .hero {
+      display: flex;
+      justify-content: center;
+      /* margin: 40px auto; */
+      background-color: #0d4121;
+    }
+    .image-container {
+      position: relative;
+      max-width: 900px;
+      width: 100%;
+      /* display: inline-block; */
+      /* text-align: center; */
+    
+    }
+    .image-container img {
+      position: relative;
+      top: 25px;
+      margin-top: 25px;
+      border: 5px solid white;
+      width: 100%;
+      height: 400px;
+      display: block;
+
+    }
+    .overlay-text {
+      position: absolute;
+      bottom: 30px;
+      left: 6px;
+      background: rgba(0, 0, 0, 0.5); 
+      color: #fff;
+      padding: 15px;
+      max-width: 40%;
+    }
+    .features .card {
+      border: none;
+      transition: transform 0.3s;
+    }
+    .features .card:hover {
+      transform: translateY(-5px);
+    }
+    .bottom-section {
+      background-color: #0d4121;
+      color: #fff;
+      padding: 30px 0;
+    }
+    
+    .footer {
+      background: #0e583f;
+      color: #fbf9f9;
+      padding: 10px;
+      text-align: start;
+    }
+    .btn-green {
+      background: #7bbf4a;
+      border: none;
+    }
+    .btn-green:hover {
+      background: #68a73d;
+    }
+    
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand text-white" href="#"> 📰BLOGFINANCIAL</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-light" href="#">Home</a>
+          <li class="nav-item"><a class="nav-link text-white" href="#">About</a>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Services</a>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Portfolio</a>
+          <li class="nav-item"><a class="nav-link text-white" href="#">Contact Us</a>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero">
+    <div class="image-container">
+       <img src="/Assets/Images/10-Great-Computer-and-Tech-Jobs.avif" alt="Image">
+       <div class="overlay-text">
+        <h5>Best on the solution</h5>
+        <small>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus voluptatem in dicta minus vero quibusdam porro optio magnam! Ipsa numquam laborum quae similique deleniti! Delectus, ipsum. Facere voluptatem neque aliquam.</small>
+       </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <div style="margin-bottom: 20px;" class="container my-5 features">
+    <div class="row text-center">
+      <div class="col-md-3">
+        <div class="card p-3">
+          <img src="https://mensgear.b-cdn.net/wp-content/uploads/2019/07/BlackBerry-Keyboard-1-2000x1333.jpg" class="card-img-top  mx-auto" style="width:80px;height:80px;" alt="">
+          <div class="card-body">
+            <h6 class="text-success">8 Things you should think before you invest your money</h6>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <a href="#" class="btn btn-green btn-sm text-white">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3">
+          <img src="https://www.shutterstock.com/image-photo/busy-african-american-entrepreneur-using-600nw-2420639493.jpg" class="card-img-top mx-auto" style="width:80px;height:80px;" alt="">
+          <div class="card-body">
+            <h6 class="text-success">8 Things you should think before you invest your money</h6>
+            <p class="text-muted">Donec venenatis vulputate lorem. Morbi nec metus.</p>
+            <a href="#" class="btn btn-green btn-sm text-white">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3">
+          <img src="https://baldowski.pl/15293-new_cart_photo/black-heels.jpg" class="card-img-top mx-auto" style="width:80px;height:80px;" alt="">
+          <div class="card-body">
+            <h6 class="text-success">8 Things you should think before you invest your money</h6>
+            <p class="text-muted">Phasellus ullamcorper ipsum rutrum nunc.</p>
+            <a href="#" class="btn btn-green btn-sm text-white">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card p-3">
+          <img src="https://previews.123rf.com/images/iordani/iordani1601/iordani160100506/50861248-little-cute-real-boy-on-white-background-gesture-smiling-close-up-sweet-kid.jpg" class="card-img-top border  border-5 border-light mx-auto" style="width:80px;height:80px;" alt="">
+          <div class="card-body">
+            <h6 class="text-success">8 Things you should think before you invest your money</h6>
+            <p class="text-muted">Nam pretium turpis et arcu. Duis arcu tortor.</p>
+            <a href="#" class="btn btn-green btn-sm text-white">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="bottom-section">
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <!-- Who we are -->
+        <div class="col-md-4 mb-4">
+          <h5>Who we are</h5><br>
+          <img src="/Assets/Images/istockphoto-1171730599-612x612.jpg" class="img-fluid border border-3 border-dark" style="width: 100px;" alt="">
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor quis magni sit. Itaque repellat quod, possimus a dicta tenetur beatae quisquam pariatur fugiat accusantium, dignissimos tempora esse reiciendis nisi voluptatum.</p>
+          <button class="btn btn-dark btn-sm">See How We Works</button>
+        </div>
+        <!-- Testimonial -->
+        <div class="col-md-4 mb-4">
+          <h5>Testimonial</h5><br>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure aliquam cumque, amet maxime illum officiis praesentium autem ratione nesciunt.</p>
+          <div class="d-flex justify-content-end">
+            <small>- John Doe, CEO</small>
+          <img src="/Assets/Images/istockphoto-981750034-612x612.jpg" class="img-fluid border border-3 border-dark rounded rounded-circle" style="width: 40px; height: 40px;" alt="">
+          </div>
+        </div>
+        <!-- Newsletter -->
+        <div class="col-md-4 mb-4">
+          <h5>Get Updates From Us</h5><br>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis itaque eveniet magni veritatis quaerat et ipsa sunt fugit est repellat aut eius autem, nobis ex, quia dicta tempore ea non.</p>
+          <form>
+            <input type="email" class="form-control mb-2" placeholder="Enter your email">
+            <button class="btn btn-dark btn-sm w-50">Send Me Update</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 BlogFinancial. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
